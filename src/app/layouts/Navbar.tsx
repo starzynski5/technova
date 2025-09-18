@@ -1,6 +1,6 @@
 "use client"
 
-import { useMediaQuery, useTheme, Grid, Tab, Tabs } from '@mui/material'
+import { useMediaQuery, useTheme, Grid, Tab, Tabs, Typography } from '@mui/material'
 import React from 'react'
 
 const Navbar = () => {
@@ -10,6 +10,8 @@ const Navbar = () => {
     return (
         <Grid container spacing={2}>
             <Grid sx={{width: '100%'}} size={12}>
+                
+
                 <Tabs
                     value={0}
                     aria-label="nav tabs example"
@@ -18,6 +20,7 @@ const Navbar = () => {
                     allowScrollButtonsMobile
                     centered={true}
                 >
+                    <Tab label="TechNova" href="/" />
 
                     <Tab label="Computers" href="/computers" />
                     <Tab label="Phones" href="/phones" />
